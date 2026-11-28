@@ -249,3 +249,15 @@ main { max-width:1280px; padding:0 40px 64px; }
  .pn-mid { gap:0; }
  .pn-mid a { padding-inline:6px; font-size:12px; }
 }
+
+/* Research introduction and downloadable CVs. */
+.home-intro { align-items:flex-start; }
+.home-intro .intro-text { max-width:850px; }
+.home-intro .home-bio { margin:14px 0 0; max-width:72ch; font-size:16px; line-height:1.7; color:#c7cbd0; }
+.home-intro .intro-contact { padding-top:5px; }
+.cv-links { display:flex; align-items:center; flex-wrap:wrap; gap:10px 18px; margin-top:18px; font-size:14px; }
+.cv-links > span { color:#aeb7be; font-weight:600; }
+.cv-links a { color:var(--text); text-decoration:underline; text-underline-offset:4px; padding:6px 0; }
+.cv-links a:hover { color:var(--accent); }
+.cv-links .file-type { font-size:11px; color:#aeb7be; margin-left:4px; text-decoration:none; }
+@media(max-width:650px) { .home-intro { flex-direction:column; gap:14px; } .home-intro .intro-contact { padding-top:0; } .cv-links { gap:5px 14px; } }
