@@ -225,17 +225,23 @@ main { max-width:1280px; padding:0 40px 64px; }
 .cotok-status-row { display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; }
 .cotok-milestone { color:#a0f0c8; font-size:14px; font-weight:600; line-height:1.5; }
 
-/* Dated updates stay compact above the project collection. */
-.news-section .section-heading { margin-bottom:18px; }
+/* Compact, scrollable news panel above the project collection. */
+.news-section { border-top:0; padding:8px 0 28px; }
+.news-section .section-heading { margin-bottom:12px; }
+.news-section .section-heading h2 { font-size:18px; font-weight:500; letter-spacing:0; }
+.news-scroll { max-height:180px; overflow-y:auto; border:1px solid var(--rule); border-radius:10px; background:#111314; scrollbar-width:thin; scrollbar-color:#535d57 transparent; scroll-padding:14px; }
+.news-scroll:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
 .news-list { list-style:none; padding:0; margin:0; }
-.news-list li { display:grid; grid-template-columns:120px minmax(0,1fr); gap:24px; padding:10px 0; }
-.news-list time,.news-list .news-date { color:var(--muted); font-size:13px; line-height:1.8; padding-top:2px; font-variant-numeric:tabular-nums; }
-.news-list p { margin:0; max-width:86ch; color:var(--text); font-size:15px; line-height:1.8; }
+.news-list li { display:grid; grid-template-columns:108px minmax(0,1fr); gap:20px; padding:14px 20px; }
+.news-list li+li { border-top:1px solid var(--rule); }
+.news-list time,.news-list .news-date { color:var(--muted); font-size:12px; line-height:1.8; padding-top:2px; font-variant-numeric:tabular-nums; }
+.news-list p { margin:0; color:var(--text); font-size:14px; line-height:1.75; }
 .news-list a { color:var(--accent); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1px; }
 .news-list a:hover { color:var(--text); }
 #cotok-title { scroll-margin-top:110px; }
 @media(max-width:650px) {
- .news-list li { grid-template-columns:1fr; gap:3px; padding:11px 0; }
+ .news-scroll { max-height:220px; }
+ .news-list li { grid-template-columns:1fr; gap:4px; padding:12px 16px; }
  .news-list time { padding-top:0; }
 }
 @media(max-width:380px) {
