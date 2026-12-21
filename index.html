@@ -67,6 +67,10 @@ try {
   }
   .venue-badges { display:flex; flex-wrap:wrap; align-items:center; gap:8px; max-width:100%; }
   .industry-entry .industry-company { margin-top:6px; }
+  #publications { padding:22px 0 26px; }
+  #publications h2 { margin:0 0 12px; font:500 18px/1.25 'Montserrat',sans-serif; }
+  #publications .resource-links { display:flex; flex-wrap:wrap; gap:12px 24px; margin:0; }
+  #publications a { white-space:nowrap; line-height:1.6; }
 </style>
 </head>
 <body>
@@ -120,6 +124,14 @@ try {
 <li><time datetime="2026-11-06">Nov 6, 2026</time><p><span aria-hidden="true">📝</span> My first-author paper <a href="#cotok-title">CoTok</a> passed the first round of review at CHI 2027!</p></li>
 <li><span class="news-date"><time datetime="2026-11-02">Nov 2</time>–<time datetime="2026-11-05">5, 2026</time></span><p><span aria-hidden="true">📍</span> Attended <a href="https://uist.acm.org/2026/" target="_blank" rel="noopener">UIST 2026</a> in Detroit!</p></li>
 </ul>
+</div>
+</section>
+<section class="site-section" id="publications" aria-labelledby="publications-heading">
+<h2 id="publications-heading">Publications</h2>
+<div class="resource-links">
+<a href="projects/cotok.html" aria-label="CHI 2027 — CoTok">CHI 2027</a>
+<a href="https://doi.org/10.1145/3807895.3807932" aria-label="I3D 2026 — Scene2Scene">I3D 2026</a>
+<a href="projects/eco-alert.html" aria-label="TEI 2027 Arts &amp; Performances — Eco Alert">TEI 2027 Arts &amp; Performances</a>
 </div>
 </section>
 <section aria-labelledby="research-heading" class="site-section research-section work-browser" id="research"><div class="section-heading"><h2 id="research-heading">Projects</h2></div><div aria-label="Filter work by theme" class="work-filters" hidden="" role="group"><button aria-controls="work-collection" aria-pressed="true" class="filter-pill" data-filter="selected" type="button">Selected</button><button aria-controls="work-collection" aria-pressed="false" class="filter-pill" data-filter="all" type="button">All</button><button aria-controls="work-collection" aria-pressed="false" class="filter-pill" data-filter="research" type="button">Research</button><button aria-controls="work-collection" aria-pressed="false" class="filter-pill" data-filter="creativity" type="button">Creativity</button><button aria-controls="work-collection" aria-pressed="false" class="filter-pill" data-filter="multimodal-spatial" type="button">Multimodal &amp; Spatial</button><button aria-controls="work-collection" aria-pressed="false" class="filter-pill" data-filter="virtual-reality" type="button">Virtual Reality</button><button aria-controls="work-collection" aria-pressed="false" class="filter-pill" data-filter="games" type="button">Games</button><button aria-controls="work-collection" aria-pressed="false" class="filter-pill" data-filter="learning" type="button">Learning</button><button aria-controls="work-collection" aria-pressed="false" class="filter-pill" data-filter="products" type="button">Products &amp; Interfaces</button></div><p aria-live="polite" class="visually-hidden" id="filter-status" role="status"></p><div id="work-collection"><span aria-hidden="true" class="work-anchor" id="projects"></span><div class="featured-work"><article aria-labelledby="scene2scene-title" class="research-feature selected-project work-entry" data-selected="true" data-topics="research creativity multimodal-spatial" data-work="scene2scene">
