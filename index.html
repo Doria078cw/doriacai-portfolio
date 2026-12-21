@@ -67,23 +67,20 @@ try {
   }
   .venue-badges { display:flex; flex-wrap:wrap; align-items:center; gap:8px; max-width:100%; }
   .industry-entry .industry-company { margin-top:6px; }
-  .publication-list { list-style:none; margin:0; padding:0; }
-  .publication-list li { display:grid; grid-template-columns:170px minmax(0,1fr); gap:28px; align-items:baseline; }
-  .publication-list li + li { margin-top:22px; padding-top:22px; border-top:1px solid var(--rule); }
-  .publication-list .pub-venue { color:var(--accent); font-size:16px; font-weight:600; line-height:1.5; }
-  .pub-venue span { display:block; font-size:13px; font-weight:500; margin-top:3px; }
+  .publication-list { list-style:none; margin:0; padding:0; display:grid; gap:24px; }
   .publication-list h3 { margin:0; font:500 18px/1.45 'Montserrat',sans-serif; letter-spacing:-.01em; text-wrap:pretty; }
   .publication-list h3 a { color:var(--text); text-decoration:none; }
   .publication-list h3 a:is(:hover,:focus-visible) { color:var(--accent); text-decoration:underline; text-underline-offset:4px; }
-  .publication-list h3 span { color:var(--accent); font-size:15px; }
-  .publication-list .author-list { margin:6px 0 0; color:var(--muted); font-size:15px; line-height:1.6; }
-  .pub-credit { font-size:13px; display:inline-block; margin-left:12px; }
+  .publication-list h3 span { color:var(--muted); font-size:14px; }
+  .publication-list .pub-meta { display:flex; align-items:baseline; flex-wrap:wrap; margin-top:5px; gap:2px 14px; font-size:14px; line-height:1.6; }
+  .pub-meta .pub-venue { color:var(--accent); font-weight:500; }
+  .pub-meta .author-list { margin:0; font:inherit; color:var(--muted); }
+  .pub-meta .author-list strong { font-weight:600; }
+  .pub-credit { font-size:13px; display:inline-block; margin-left:10px; }
   @media(max-width:720px) {
-    .publication-list li { grid-template-columns:minmax(0,1fr); gap:6px; }
     .publication-list h3 { font-size:17px; }
-    .publication-list .pub-venue { font-size:14px; }
-    .pub-venue span { display:inline; margin-left:8px; }
-    .pub-credit { display:block; margin:3px 0 0; }
+    .publication-list .pub-meta { flex-direction:column; }
+    .pub-credit { display:block; margin:2px 0 0; }
   }
 </style>
 </head>
@@ -132,7 +129,7 @@ try {
 <div class="section-heading"><h2 id="news-heading">News</h2></div>
 <div aria-label="News updates" class="news-scroll" role="region" tabindex="0">
 <ul class="news-list">
-<li><time datetime="2026-12-18">Dec 18, 2026</time><p><span aria-hidden="true">🎉</span> My first-author paper <a href="#cotok-title">CoTok</a> was accepted as a full paper at CHI 2027!</p></li>
+<li><time datetime="2026-12-18">Dec 18, 2026</time><p><span aria-hidden="true">🎉</span> I am excited to share that my first-author paper, <a href="#cotok-title">CoTok</a>, has been accepted as a full paper at CHI 2027!</p></li>
 <li><time datetime="2026-12-05">Dec 5, 2026</time><p><span aria-hidden="true">🌿</span> Our paper “<a href="projects/eco-alert.html">Eco Alert: Breathing with a Plant in Polluted Air</a>” was accepted to <a href="https://tei.acm.org/2027/" rel="noopener" target="_blank">TEI 2027</a>!</p></li>
 <li><time datetime="2026-11-12">Nov 12, 2026</time><p><span aria-hidden="true">🎤</span> I presented <a href="https://dac.siggraph.org/sparks/2026-11-13_playing-for-good/" target="_blank" rel="noopener">The Body in Play</a> at ACM SIGGRAPH Digital Arts SPARKS: Playing for Good, sharing <a href="projects/eco-alert.html">Eco Alert</a> and <a href="projects/hear-your-sound.html">Hear Your Sound</a>.</p></li>
 <li><time datetime="2026-11-06">Nov 6, 2026</time><p><span aria-hidden="true">📝</span> My first-author paper <a href="#cotok-title">CoTok</a> passed the first round of review at CHI 2027!</p></li>
@@ -144,23 +141,23 @@ try {
 <div class="section-heading"><h2 id="publications-heading">Publications</h2></div>
 <ul class="publication-list">
 <li>
-  <div class="pub-venue">CHI 2027</div>
-  <div>
-    <h3><a href="projects/cotok.html">CoTok: Collaborative Creativity in Short-Video Creation by Leveraging Features Inspired by Social Media&nbsp;<span aria-hidden="true">→</span></a></h3>
+  <h3><a href="projects/cotok.html">CoTok: Collaborative Creativity in Short-Video Creation by Leveraging Features Inspired by Social Media&nbsp;<span aria-hidden="true">→</span></a></h3>
+  <div class="pub-meta">
+    <div class="pub-venue">CHI 2027</div>
     <p class="author-list"><strong>Wei Cai</strong>, Ziyao Xiong, Xiao Luo, Xukun Jin, Ray LC</p>
   </div>
 </li>
 <li>
-  <div class="pub-venue">TEI 2027 <span>Arts &amp; Performances</span></div>
-  <div>
-    <h3><a href="projects/eco-alert.html">Eco Alert: Breathing with a Plant in Polluted Air&nbsp;<span aria-hidden="true">→</span></a></h3>
+  <h3><a href="projects/eco-alert.html">Eco Alert: Breathing with a Plant in Polluted Air&nbsp;<span aria-hidden="true">→</span></a></h3>
+  <div class="pub-meta">
+    <div class="pub-venue">TEI 2027 <span>Arts &amp; Performances</span></div>
     <p class="author-list"><strong>Wei Cai</strong>, Wenlin Huang, Lei Zhang</p>
   </div>
 </li>
 <li>
-  <div class="pub-venue">I3D 2026</div>
-  <div>
-    <h3><a href="https://doi.org/10.1145/3807895.3807932">Scene2Scene: LLM-driven 3D Spatial Blockout for Guided AI Video Synthesis&nbsp;<span aria-hidden="true">↗</span></a></h3>
+  <h3><a href="https://doi.org/10.1145/3807895.3807932">Scene2Scene: LLM-driven 3D Spatial Blockout for Guided AI Video Synthesis&nbsp;<span aria-hidden="true">↗</span></a></h3>
+  <div class="pub-meta">
+    <div class="pub-venue">I3D 2026</div>
     <p class="author-list">Yutong Alison Mei*, <strong>Wei Cai*</strong> <span class="pub-credit">* Equal contribution</span></p>
   </div>
 </li>
