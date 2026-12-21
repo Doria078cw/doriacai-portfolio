@@ -46,6 +46,21 @@ try {
     .pill-nav .pn-mid a { padding-inline:6px; font-size:12px; }
     .theme-toggle { width:34px; height:34px; }
   }
+  .pill-nav .pn-mid a[aria-current="page"]::after { transform:scaleX(1); }
+  @media(max-width:520px) {
+    .pill-nav .pn-brand-text { display:none; }
+    .pill-nav .orbit-icon { display:block; width:26px; height:26px; }
+    .pill-nav .pn-mid { gap:3px; }
+    .pill-nav .pn-mid a { font-size:12px; padding-inline:8px; }
+    .pill-nav { padding:9px 12px; }
+  }
+  @media(max-width:350px) { .pill-nav .pn-mid a { padding-inline:5px; } }
+  .home-intro .home-bio { color:var(--muted); text-wrap:pretty; }
+  .projects-main { padding-top:126px; }
+  .projects-main #research { padding-top:0; border-top:0; }
+  .projects-main h1 { font:400 clamp(30px,3.4vw,42px)/1.2 'Montserrat',sans-serif; letter-spacing:-.025em; margin:0; }
+  .about-details .research-copy { font-size:16px; line-height:1.8; max-width:82ch; margin:0 0 16px; color:var(--muted); }
+  @media(max-width:650px) { .projects-main { padding-top:105px; } }
 </style>
 </head>
 <body class="about-page">
@@ -77,7 +92,7 @@ try {
 </div>
 </a>
 <!-- CENTER: section links -->
-<div class="pn-mid"><a href="index.html#research">Work</a><a aria-current="page" href="about.html">About</a><button class="theme-toggle" type="button" aria-label="Light mode" aria-pressed="false" hidden>
+<div class="pn-mid"><a href="index.html">Home</a><a href="projects.html">Projects</a><a aria-current="page" href="about.html">About</a><button class="theme-toggle" type="button" aria-label="Light mode" aria-pressed="false" hidden>
   <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
   <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.3A9 9 0 0 1 10.7 3.1a9 9 0 1 0 10.2 10.2Z"/></svg>
 </button></div>
@@ -89,8 +104,8 @@ try {
 <p class="intro-role">Columbia University · HCI Researcher</p>
 <p class="intro-focus">Human–AI Co-Creation · Creativity Support · Multimodal &amp; Spatial Interaction</p>
 <p>Hi, I’m Doria! I’m an HCI researcher who recently completed my M.A. in Design and Development of Digital Games at Columbia University. My work explores how interactive tools support creativity, expression, and collaboration, from authoring with AI to spatial and embodied play.</p>
-<p>I have been fortunate to receive research mentorship from Prof. <a class="bio-link" href="https://mkremins.github.io/" rel="noopener" target="_blank">Max Kreminski</a> at Cornell Tech, Prof. <a class="bio-link" href="https://www.scm.cityu.edu.hk/en/people/ray-lc" rel="noopener" target="_blank">Ray LC</a> at City University of Hong Kong, Prof. <a class="bio-link" href="https://www.tc.columbia.edu/faculty/jl3471/" rel="noopener" target="_blank">Joey Lee</a> at Columbia University, Prof. <a class="bio-link" href="https://raynez.art/team/" rel="noopener" target="_blank">Lei Zhang</a> at NJIT, and Prof. <a class="bio-link" href="https://hci.ucla.edu/" rel="noopener" target="_blank">Xiang “Anthony” Chen</a> at UCLA.</p>
-<p>Beyond research, I love making games and experimenting with AI in my own creative work. I won Best Design at Global Game Jam, and my AI short film was selected as a finalist and Autodesk Award nominee at the MIT AI Film Festival. In industry, I have worked on AI-powered creation tools at <a class="bio-link" href="https://www.bytedance.com" rel="noopener" target="_blank">ByteDance</a>, <a class="bio-link" href="https://www.meitu.com" rel="noopener" target="_blank">Meitu</a>, and <a class="bio-link" href="https://kaze.ai" rel="noopener" target="_blank">Kaze.ai</a>, with projects in generative image and video, 3D, AR, and creative AI experiences. During my undergraduate studies, I also worked as an interaction designer at KMAX, designing educational VR experiences.</p>
+
+<p>Beyond research, I love making games and experimenting with AI in my own creative work. I won Best Design at Global Game Jam, and my AI short film was selected as a finalist and Autodesk Award nominee at the MIT AI Film Festival.</p>
 
 <div aria-label="Contact links" class="intro-contact" id="contact"><a aria-label="Email: wc2876@tc.columbia.edu" class="contact-icon" href="mailto:wc2876@tc.columbia.edu" title="wc2876@tc.columbia.edu"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m3 6 9 7 9-7"></path></svg></a><a aria-label="LinkedIn" class="contact-icon" href="https://www.linkedin.com/in/wei-cai-b1316a303" rel="noopener" target="_blank" title="LinkedIn">
 <svg viewbox="0 0 24 24"><path d="M20.447 20.452H17.21v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.989V9h3.101v1.561h.044c.432-.818 1.487-1.681 3.061-1.681 3.274 0 3.878 2.154 3.878 4.955v6.617zM5.337 7.433a1.8 1.8 0 1 1 0-3.601 1.8 1.8 0 0 1 0 3.601zM6.961 20.452H3.71V9h3.251v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
@@ -100,6 +115,10 @@ try {
 </div>
 </header>
 <div class="about-details">
+<section class="site-section" id="education" aria-labelledby="education-heading"><div class="section-heading"><h2 id="education-heading">Education</h2></div><div class="industry-list"><article class="industry-entry"><div><h3>Teachers College, Columbia University</h3></div><div><p class="industry-role">M.A. in Design and Development of Digital Games</p></div></article><article class="industry-entry"><div><h3>Fuzhou University</h3></div><div><p class="industry-role">B.E. in Digital Media Technology</p></div></article><article class="industry-entry"><div><h3>Maynooth University</h3></div><div><p class="industry-role">B.S. in Multimedia, Mobile &amp; Web Development</p></div></article></div></section>
+<section class="site-section" id="research-experience" aria-labelledby="research-experience-heading"><div class="section-heading"><h2 id="research-experience-heading">Research Experience</h2></div><p class="research-copy">At NJIT’s Immersive Creation Lab, I work on tools for planning movement and camera paths in VR. In <a class="bio-link" href="projects.html#cotok-title">CoTok</a>, I explored how groups can turn individual ideas into a shared plan for a short video.</p><p class="research-copy">I have been fortunate to receive research mentorship from Prof. <a class="bio-link" href="https://mkremins.github.io/" rel="noopener" target="_blank">Max Kreminski</a> at Cornell Tech, Prof. <a class="bio-link" href="https://www.scm.cityu.edu.hk/en/people/ray-lc" rel="noopener" target="_blank">Ray LC</a> at City University of Hong Kong, Prof. <a class="bio-link" href="https://www.tc.columbia.edu/faculty/jl3471/" rel="noopener" target="_blank">Joey Lee</a> at Columbia University, Prof. <a class="bio-link" href="https://raynez.art/team/" rel="noopener" target="_blank">Lei Zhang</a> at NJIT, and Prof. <a class="bio-link" href="https://hci.ucla.edu/" rel="noopener" target="_blank">Xiang “Anthony” Chen</a> at UCLA.</p></section>
+<section aria-labelledby="industry-heading" class="site-section industry-section" id="industry"><div class="section-heading"><h2 class="" id="industry-heading">Industry Experience</h2></div><div class="industry-list"><article class="industry-entry"><div><p class="eyebrow">2026</p><h3>Business &amp; Pleasure Co.</h3><p class="industry-company">An outdoor lifestyle brand known for beach umbrellas and accessories.</p></div><div><p class="industry-role">Social Media Assistant Intern</p><p>I created visual content and planned Pinterest posts for the brand.</p></div></article><a class="industry-entry" href="projects/kaze-ai.html"><div><p class="eyebrow">2026</p><h3>Kaze AI</h3><p class="industry-company">An AI platform for generating and editing images and video through chat.</p></div><div><p class="industry-role">AI Product Manager &amp; User Experience Researcher</p><p>I researched how creators use AI video tools and designed presets they could build on.</p></div></a><a class="industry-entry" href="projects/bytedance.html"><div><p class="eyebrow">2025</p><h3>ByteDance</h3><p class="industry-company">The technology company behind Douyin and TikTok.</p></div><div><p class="industry-role">AI Product Manager &amp; Creative Technologist</p><p>I worked with designers and engineers on Douyin’s Effects &amp; Creation team to develop and launch AI video effects.</p></div></a><article class="industry-entry"><div><p class="eyebrow">2024</p><h3>Meitu</h3><p class="industry-company">A technology company that makes photo and video editing apps.</p></div><div><p class="industry-role">Creative Technologist</p><p>At MT Lab, I built generation workflows and launched five AI effects across Moki, Meitu, and Whee.</p></div></article><article class="industry-entry"><div><p class="eyebrow">2024</p><h3>KMAX</h3><p class="industry-company">A company that develops virtual reality products, including tools for education.</p></div><div><p class="industry-role">VR Interaction Designer</p><p>I designed interaction flows and 3D prototypes for Studio A3 and used feedback from headset tests to refine the experience.</p></div></article></div></section>
+
 <section aria-labelledby="talks-heading" class="site-section" id="talks">
 <div class="section-heading"><h2 id="talks-heading">Talks</h2></div>
 <div class="industry-list"><article class="industry-entry">
